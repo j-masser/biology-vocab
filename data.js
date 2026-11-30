@@ -62,7 +62,7 @@ export const UNITS = [
 
   // ---------- Elephants ----------
   {"id":"el_pop","name":"Populations & Limiting Factors","set":"elephants","start":"2026-11-14"},
-  {"id":"el_ns","name":"Natural Selection","set":"elephants","start":"TBD"},
+  {"id":"el_ns","name":"Natural Selection","set":"elephants","start":"2026-11-25"},
   {"id":"el_dna","name":"DNA Profiling","set":"elephants","start":"TBD"},
   {"id":"el_cons","name":"Human Activity & Conservation","set":"elephants","start":"TBD"},
   {"id":"el_photo","name":"Photosynthesis","set":"elephants","start":"TBD"},

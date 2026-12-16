@@ -64,8 +64,8 @@ export const UNITS = [
   {"id":"el_pop","name":"Populations & Limiting Factors","set":"elephants","start":"2026-11-14"},
   {"id":"el_ns","name":"Natural Selection","set":"elephants","start":"2026-11-25"},
   {"id":"el_dna","name":"DNA Profiling","set":"elephants","start":"2026-12-16"},
-  {"id":"el_cons","name":"Human Activity & Conservation","set":"elephants","start":"TBD"},
-  {"id":"el_photo","name":"Photosynthesis","set":"elephants","start":"TBD"},
+  {"id":"el_cons","name":"Human Activity & Conservation","set":"elephants","start":"2026-12-16"},
+  {"id":"el_photo","name":"Photosynthesis","set":"elephants","start":"2026-12-16"},
   {"id":"el_energy","name":"Cellular Respiration & ATP","set":"elephants","start":"TBD"},
 
   // ---------- Otters (add lessons here, e.g. {"id": "ot_lesson1", "name": "Lesson name", "set": "otters", "start": "TBD"},) ----------
@@ -196,6 +196,7 @@ export const TERMS = [
   {"id": "glucose", "t": "Glucose", "u": "el_photo", "d": "C₆H₁₂O₆. A sugar made by photosynthesis that stores energy in its bonds. Cells break it down in cellular respiration to make ATP, and plants use it to build cellulose (biomass).", "ex": "The product plants make from sunlight"},
   {"id": "oxygen", "t": "Oxygen", "u": "el_photo", "d": "O₂. A product of photosynthesis and a reactant (ingredient) of cellular respiration.", "ex": "6 O₂ in the photosynthesis equation"},
   {"id": "light", "t": "Light", "u": "el_photo", "d": "Light energy from the sun powers photosynthesis. It is written over the arrow in the photosynthesis equation because it is energy, not a molecule.", "ex": "Sunlight hitting a leaf"},
+  {"id": "germination", "t": "Germination", "u": "el_photo", "d": "When a seed sprouts and begins to grow into a new plant.", "ex": "Seeds collected from elephant dung sprouting in the class experiment"},
   {"id": "atp", "t": "ATP", "u": "el_energy", "d": "Adenosine triphosphate: the usable form of energy that cells create from food to power essential life functions like movement, growth and repair.", "ex": "Muscle cells use ATP to move"},
 
   // ---------- Otters (add terms here) ----------
@@ -264,7 +265,7 @@ export const TERMS = [
   {"id": "ca_cell_cycle", "t": "Cell cycle", "u": "ca_cycle", "d": "The series of phases a cell goes through as it grows, copies its DNA and divides: G1, S and G2 (interphase), then M (mitosis and cytokinesis).", "ex": "G1 → S → G2 → M"},
   {"id": "ca_g1_s_g2_m", "t": "G1, S, G2, M", "u": "ca_cycle", "d": "The four phases of the cell cycle. G1: the first growth phase, when the cell increases in size and makes new organelles. S: the synthesis phase, when the DNA is replicated. G2: the second growth phase, when the cell grows and makes proteins needed for division. M: mitosis.", "ex": "S stands for synthesis"},
   {"id": "ca_interphase", "t": "Interphase", "u": "ca_cycle", "d": "The G1, S and G2 phases of the cell cycle, when the cell is not dividing. The cell grows and replicates its DNA.", "ex": "Most of a cell's life is spent in interphase"},
-  {"id": "ca_mitosis", "t": "Mitosis", "u": "ca_cycle", "d": "Division of the nucleus. The two copies of DNA are separated, and mitosis creates 2 genetically identical diploid cells. It is followed by cytokinesis, the division of the cytoplasm.", "ex": "Skin cells dividing to heal a cut"},
+  {"id": "ca_mitosis", "t": "Mitosis", "u": "ca_cycle", "also": ["el_photo"], "d": "Division of the nucleus. The two copies of DNA are separated, and mitosis creates 2 genetically identical diploid cells. It is followed by cytokinesis, the division of the cytoplasm. Plants grow by dividing cells through mitosis, especially in the root tips.", "ex": "Root tip cells dividing as a seedling grows; skin cells dividing to heal a cut"},
   {"id": "ca_cell_cycle_checkpoints", "t": "Cell cycle checkpoints", "u": "ca_cycle", "d": "Control points that act like stop lights, controlling the growth and division of non-cancerous cells. Cancer cells have mutations that let them ignore the checkpoints.", "ex": "The cell checks its DNA before moving on to mitosis"},
   {"id": "ca_stem_cell", "t": "Stem cell", "u": "ca_stem", "d": "A cell that can change and transform into other types of cells in the body.", "ex": "The zygote; stem cells in bone marrow"},
   {"id": "ca_cell_differentiation", "t": "Cell differentiation", "u": "ca_stem", "d": "The process where stem cells change into other types of cells. The cells turn on different sets of genes and become specialized to perform a specific function within the body.", "ex": "A stem cell becoming a muscle, nerve or blood cell"},
@@ -386,6 +387,9 @@ export const NOTES = [
   {"id":"n95","u":"el_photo","s":"[Plants], [algae] and some bacteria use photosynthesis to make their own food. They are known as [autotrophs] (self-feeders)."},
   {"id":"n96","u":"el_photo","s":"Photosynthesis converts light energy into [chemical] energy stored in the bonds of organic molecules."},
   {"id":"n97","u":"el_photo","s":"Plants use the glucose from photosynthesis to build starch and [cellulose], their biomass."},
+  {"id": "el_photo_1", "u": "el_photo", "s": "Passing through the digestive tract of an animal increases the percentage of seeds that [sprout]."},
+  {"id": "el_photo_2", "u": "el_photo", "s": "Plant parts like the root and leaf grow by dividing using a process called [mitosis]."},
+  {"id": "el_photo_3", "u": "el_photo", "s": "When the nucleus is present, the cell is in [interphase] and not preparing to divide."},
   {"id":"n98","u":"el_energy","s":"[Cellular respiration] is done in [all] organisms, both those that are [autotrophs] as well as those that need to [consume] food and are [heterotrophs]."},
   {"id":"n99","u":"el_energy","s":"In cellular respiration, [glucose] is broken down, releasing the [energy] stored in its bonds. This is used to produce [ATP]."},
   {"id":"n100","u":"el_energy","s":"ATP is the usable form of [energy] that cells create from food to power essential life functions like movement, growth and repair."},
